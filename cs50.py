@@ -1,8 +1,9 @@
 #----------Functions and Variables----------
-input("What is your name? ")
-print("Hello, Nikhil") 
-print("Learning Python")
+#input("What is your name? ")
+#print("Hello, Nikhil") 
+#print("Learning Python")
 #----------Variables----------
 name=input("What is your name? ")
 print("hello,")
 print(name)
+print("Welcome to CS50")
